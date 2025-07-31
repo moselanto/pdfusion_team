@@ -1,0 +1,21 @@
+File type test.png
+linux-commands:
+cd - change directory
+mkdir - make directory(create new folder)
+ls - list(list all items inside a folder)
+pwd - present working directory(confirm path)
+touch <file_name> - creating a file
+code . - open directory on vscode
+clear - clearing content
+git - version control, sudo apt install git
+
+git config --global user.name "<github_username>"
+git config --global user.email "<github_email>"
+git config --list --
+notes.git
+
+git commands:
+-git init
+- git add <file_name> - (specific updated file)
+- git add . - (adding all the files)
+-git commit -m "initial commit"
