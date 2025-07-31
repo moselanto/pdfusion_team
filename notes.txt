@@ -19,3 +19,5 @@ git commands:
 - git add <file_name> - (specific updated file)
 - git add . - (adding all the files)
 -git commit -m "initial commit"
+ git branch
+ 
